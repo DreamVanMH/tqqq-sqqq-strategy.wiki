@@ -36,6 +36,7 @@ git merge origin/main
 # (Optional) Resolve merge conflicts, then:
 git add .
 git commit
+git push origin aws-dev
 ```
 
 ---
