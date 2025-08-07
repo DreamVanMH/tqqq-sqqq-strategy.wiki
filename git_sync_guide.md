@@ -25,17 +25,20 @@ Any time you:
 ## 🚀 Standard Daily Development Workflow
 ```bash
 # 1. Checkout your working branch
-git checkout aws-dev
+git checkout main
 
 # 2. Fetch latest from GitHub
-git fetch origin
+git fetch origin main
 
-# 3. Merge latest main into your dev branch
-git merge origin/main
+# 3. Checkout your working branch
+git checkout aws-dev
 
-# (Optional) Resolve merge conflicts, then:
+# 4. Merge latest main into your dev branch
+git merge main
+
+# 5. (Optional) Resolve merge conflicts, then:
 git add .
-git commit
+git commit -m "$MESSAGE"
 git push origin aws-dev
 ```
 
